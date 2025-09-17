@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Had (Snake)</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>Had</h1>
+        <div class="stats">
+          <div>Skóre: <span id="score">0</span></div>
+          <div>Rekord: <span id="best">0</span></div>
+        </div>
+      </header>
+
+      <main class="stage">
+        <canvas id="game" width="480" height="480" aria-label="Hrací plocha" role="img"></canvas>
+      </main>
+
+      <footer class="controls">
+        <button id="btn-pause" aria-pressed="false" type="button">Pauza</button>
+        <button id="btn-reset" type="button">Reset</button>
+        <label class="speed" for="speed">
+          Rychlost:
+          <input id="speed" type="range" min="4" max="20" step="1" value="10" />
+          <span id="speed-label">10</span>
+        </label>
+      </footer>
+
+      <section class="help">
+        <p>Ovládání: Šipky nebo WASD. P – pauza, R – restart.</p>
+      </section>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+  </html>
+
